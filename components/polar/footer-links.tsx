@@ -15,7 +15,7 @@ export function FooterLinks({ brand }: { brand: Brand }) {
           <div className="flex flex-wrap items-center justify-center gap-4 text-xs text-gray-500">
             <Link href="/privacy" className="transition-colors hover:text-gray-900">Privacy Policy</Link>
             <span className="text-gray-300">|</span>
-            <Link href="/terms" className="transition-colors hover:text-gray-900">Terms of Service</Link>
+            <Link href="/terms" className="transition-colors hover:text-gray-900">Terms &amp; Conditions</Link>
             {brand.phoneDisplay && (
               <>
                 <span className="text-gray-300">|</span>

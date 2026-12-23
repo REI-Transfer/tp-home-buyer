@@ -87,7 +87,7 @@ export function FooterSection({ brand }: { brand: Brand }) {
               Privacy Policy
             </Link>
             <Link href="/terms" className="text-xs text-white/30 hover:text-white/60 transition-colors">
-              Terms of Service
+              Terms &amp; Conditions
             </Link>
           </div>
         </div>
